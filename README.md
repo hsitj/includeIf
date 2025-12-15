@@ -28,5 +28,5 @@ C:\Users\Administrator\.ssh\id_rsa_sjwayrhz
 
 然后进入目录`D:\Projects-hsitj`下创建的项目使用的就是hsitj的配置信息
 
-进入目录`D:\Projects-sjwayrhz`下创建的项目使用的就是hsitj的配置信息
+进入目录`D:\Projects-sjwayrhz`下创建的项目使用的就是sjwayrhz的配置信息
 
